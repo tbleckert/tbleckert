@@ -8,15 +8,15 @@
   role="img"
   aria-labelledby="title desc"
   data-issue-date="2026-11-23"
-  data-issue-edition="1"
-  data-theme="dark"
+  data-issue-edition="2"
+  data-theme="light"
 >
   <title id="title">
-    Tobias Bleckert — Il Codice Sportivo, issue 023.1, dark edition
+    Tobias Bleckert — Il Codice Sportivo, issue 023.2, light edition
   </title>
 
   <desc id="desc">
-    A sporting-paper profile with a footballer-coder illustration, 521 contributions against 437.7 xC, 26 active days, a 1-day streak, recent form, and 8 active projects.
+    A sporting-paper profile with a footballer-coder illustration, 617 contributions against 437.7 xC, 27 active days, a 2-day streak, recent form, and 8 active projects.
   </desc>
 
   <style>
@@ -28,53 +28,53 @@
         Helvetica,
         Arial,
         sans-serif;
-      fill: #f0f6fc;
+      fill: #1f2328;
     }
 
     .paper {
-      fill: #0d1117;
+      fill: #ffffff;
     }
 
     .crease {
-      stroke: #30363d;
+      stroke: #d0d7de;
       stroke-width: 2;
       opacity: 0.35;
     }
 
     .rule {
-      stroke: #8c959f;
+      stroke: #57606a;
       stroke-width: 3;
     }
 
     .fine-rule {
-      stroke: #30363d;
+      stroke: #d0d7de;
       stroke-width: 1;
     }
 
     .heavy-rule {
-      stroke: #8c959f;
+      stroke: #57606a;
       stroke-width: 7;
     }
 
     .bar {
-      fill: #f0f6fc;
+      fill: #1f2328;
     }
 
     .form-win {
-      fill: #f0f6fc;
-      stroke: #f0f6fc;
+      fill: #1f2328;
+      stroke: #1f2328;
       stroke-width: 2;
     }
 
     .form-draw {
       fill: none;
-      stroke: #f0f6fc;
+      stroke: #1f2328;
       stroke-width: 2;
     }
 
     .form-loss {
       fill: none;
-      stroke: #30363d;
+      stroke: #d0d7de;
       stroke-width: 2;
     }
 
@@ -141,7 +141,7 @@
     }
 
     .form-letter-win {
-      fill: #0d1117;
+      fill: #ffffff;
     }
 
     .column-title {
@@ -151,7 +151,7 @@
     }
 
     .squad-number {
-      fill: #f0f6fc;
+      fill: #1f2328;
       font-size: 20px;
     }
 
@@ -202,7 +202,7 @@
     y="61"
     text-anchor="middle"
   >
-    ISSUE 023.1 · MIDDAY EDITION · 12:57
+    ISSUE 023.2 · LATE EDITION · 21:58
   </text>
 
   <text
@@ -231,7 +231,7 @@
     x="58"
     y="315"
   >
-    <tspan x="58">Un giorno</tspan>
+    <tspan x="58">Due giorni</tspan>
     <tspan x="58" dy="70">senza fermarsi.</tspan>
   </text>
 
@@ -246,7 +246,7 @@
               x="58"
               dy="0"
             >
-              1 days unbeaten. JavaScript controls the
+              2 days unbeaten. JavaScript controls the
             </tspan>
 
             <tspan
@@ -354,18 +354,18 @@
         <rect
           class="bar"
           x="197.8"
-          y="715.8"
+          y="701.1"
           width="9.5"
-          height="106.2"
+          height="120.9"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="213.3"
-          y="749.0"
+          y="741.6"
           width="9.5"
-          height="73.0"
+          height="80.4"
           opacity="0.95"
         />
 
@@ -381,9 +381,9 @@
         <rect
           class="bar"
           x="244.4"
-          y="737.9"
+          y="734.3"
           width="9.5"
-          height="84.1"
+          height="87.8"
           opacity="0.95"
         />
 
@@ -417,36 +417,36 @@
         <rect
           class="bar"
           x="306.5"
-          y="708.4"
+          y="656.8"
           width="9.5"
-          height="113.6"
+          height="165.2"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="322.1"
-          y="737.9"
+          y="660.5"
           width="9.5"
-          height="84.1"
+          height="161.5"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="337.6"
-          y="734.3"
+          y="682.6"
           width="9.5"
-          height="87.8"
+          height="139.4"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="353.1"
-          y="749.0"
+          y="693.7"
           width="9.5"
-          height="73.0"
+          height="128.3"
           opacity="0.95"
         />
 
@@ -462,18 +462,18 @@
         <rect
           class="bar"
           x="384.2"
-          y="796.9"
+          y="793.3"
           width="9.5"
-          height="25.1"
+          height="28.8"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="399.7"
-          y="804.3"
+          y="800.6"
           width="9.5"
-          height="17.7"
+          height="21.4"
           opacity="0.95"
         />
 
@@ -525,19 +525,19 @@
         <rect
           class="bar"
           x="492.9"
-          y="793.3"
+          y="782.2"
           width="9.5"
-          height="28.8"
+          height="39.8"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="508.5"
-          y="817.0"
+          y="734.3"
           width="9.5"
-          height="5.0"
-          opacity="0.2"
+          height="87.8"
+          opacity="0.95"
         />
 
   </g>
@@ -587,7 +587,7 @@
   </text>
 
   <text class="score-main" x="835" y="399">
-    521
+    617
   </text>
 
   <line class="fine-rule" x1="835" y1="424" x2="1142" y2="424" />
@@ -600,16 +600,16 @@
     y="509"
     text-anchor="end"
   >
-    19% ABOVE XC
+    41% ABOVE XC
   </text>
 
   <line class="fine-rule" x1="835" y1="540" x2="1142" y2="540" />
 
   <text class="score-label" x="835" y="575">ACTIVE DAYS</text>
-  <text class="score-value" x="835" y="625">26</text>
+  <text class="score-value" x="835" y="625">27</text>
 
   <text class="score-label" x="1000" y="575">DAY STREAK</text>
-  <text class="score-value" x="1000" y="625">1</text>
+  <text class="score-value" x="1000" y="625">2</text>
 
   <line class="fine-rule" x1="835" y1="651" x2="1142" y2="651" />
 
@@ -780,7 +780,7 @@
               x="58"
               dy="0"
             >
-              54% of recent commits arrive in
+              51% of recent commits arrive in
             </tspan>
 
             <tspan
@@ -794,7 +794,7 @@
               x="58"
               dy="29"
             >
-              begins around 21:00.
+              begins around 22:00.
             </tspan>
 
     </text>
@@ -833,7 +833,7 @@
           x="486"
           y="1043"
         >
-          CAPTAIN · IN FORM · 62%
+          CAPTAIN · IN FORM · 54%
         </text>
 
         <line
@@ -865,7 +865,7 @@
           x="486"
           y="1137"
         >
-          ROTATING · 37%
+          STEADY · 45%
         </text>
 
         <line
@@ -897,7 +897,7 @@
           x="486"
           y="1231"
         >
-          STEADY · 1%
+          STEADY · 0%
         </text>
 
   </g>
@@ -972,10 +972,10 @@
   <text class="footer-copy" x="58" y="1447">TOBIAS BLECKERT</text>
 
   <text class="footer-issue" x="600" y="1452" text-anchor="middle">
-    023.1
+    023.2
   </text>
 
   <text class="footer-copy" x="1142" y="1447" text-anchor="end">
-    FIRST EDITION OF THE DAY
+    SECOND EDITION OF THE DAY
   </text>
 </svg>
