@@ -7,16 +7,16 @@
   viewBox="0 0 1200 1480"
   role="img"
   aria-labelledby="title desc"
-  data-issue-date="2026-11-28"
-  data-issue-edition="2"
+  data-issue-date="2026-11-29"
+  data-issue-edition="1"
   data-theme="dark"
 >
   <title id="title">
-    Tobias Bleckert — Il Codice Sportivo, issue 028.2, dark edition
+    Tobias Bleckert — Il Codice Sportivo, issue 029.1, dark edition
   </title>
 
   <desc id="desc">
-    A sporting-paper profile with a footballer-coder illustration, 599 contributions against 486.0 xC, 27 active days, a 7-day streak, recent form, and 6 active projects.
+    A sporting-paper profile with a footballer-coder illustration, 568 contributions against 481.7 xC, 27 active days, a 8-day streak, recent form, and 6 active projects.
   </desc>
 
   <style>
@@ -193,7 +193,7 @@
     x="58"
     y="61"
   >
-    SATURDAY 28 NOVEMBER 2026
+    SUNDAY 29 NOVEMBER 2026
   </text>
 
   <text
@@ -202,7 +202,7 @@
     y="61"
     text-anchor="middle"
   >
-    ISSUE 028.2 · LATE EDITION · 21:58
+    ISSUE 029.1 · MIDDAY EDITION · 12:56
   </text>
 
   <text
@@ -231,7 +231,7 @@
     x="58"
     y="315"
   >
-    <tspan x="58">Sette giorni</tspan>
+    <tspan x="58">Otto giorni</tspan>
     <tspan x="58" dy="70">senza fermarsi.</tspan>
   </text>
 
@@ -246,7 +246,7 @@
               x="58"
               dy="0"
             >
-              7 days unbeaten. JavaScript controls the
+              8 days unbeaten. JavaScript controls the
             </tspan>
 
             <tspan
@@ -273,15 +273,6 @@
         <rect
           class="bar"
           x="58.0"
-          y="631.0"
-          width="9.5"
-          height="191.0"
-          opacity="0.95"
-        />
-
-        <rect
-          class="bar"
-          x="73.5"
           y="685.5"
           width="9.5"
           height="136.5"
@@ -290,7 +281,7 @@
 
         <rect
           class="bar"
-          x="89.1"
+          x="73.5"
           y="776.2"
           width="9.5"
           height="45.8"
@@ -299,7 +290,7 @@
 
         <rect
           class="bar"
-          x="104.6"
+          x="89.1"
           y="572.0"
           width="9.5"
           height="250.0"
@@ -308,7 +299,7 @@
 
         <rect
           class="bar"
-          x="120.1"
+          x="104.6"
           y="676.4"
           width="9.5"
           height="145.6"
@@ -317,7 +308,7 @@
 
         <rect
           class="bar"
-          x="135.7"
+          x="120.1"
           y="726.3"
           width="9.5"
           height="95.7"
@@ -326,7 +317,7 @@
 
         <rect
           class="bar"
-          x="151.2"
+          x="135.7"
           y="658.2"
           width="9.5"
           height="163.8"
@@ -335,10 +326,19 @@
 
         <rect
           class="bar"
-          x="166.7"
+          x="151.2"
           y="717.2"
           width="9.5"
           height="104.8"
+          opacity="0.95"
+        />
+
+        <rect
+          class="bar"
+          x="166.7"
+          y="744.5"
+          width="9.5"
+          height="77.5"
           opacity="0.95"
         />
 
@@ -354,15 +354,6 @@
         <rect
           class="bar"
           x="197.8"
-          y="744.5"
-          width="9.5"
-          height="77.5"
-          opacity="0.95"
-        />
-
-        <rect
-          class="bar"
-          x="213.3"
           y="649.2"
           width="9.5"
           height="172.8"
@@ -371,7 +362,7 @@
 
         <rect
           class="bar"
-          x="228.9"
+          x="213.3"
           y="617.4"
           width="9.5"
           height="204.6"
@@ -380,7 +371,7 @@
 
         <rect
           class="bar"
-          x="244.4"
+          x="228.9"
           y="626.5"
           width="9.5"
           height="195.5"
@@ -389,7 +380,7 @@
 
         <rect
           class="bar"
-          x="259.9"
+          x="244.4"
           y="653.7"
           width="9.5"
           height="168.3"
@@ -398,7 +389,7 @@
 
         <rect
           class="bar"
-          x="275.5"
+          x="259.9"
           y="667.3"
           width="9.5"
           height="154.7"
@@ -407,7 +398,7 @@
 
         <rect
           class="bar"
-          x="291.0"
+          x="275.5"
           y="817.0"
           width="9.5"
           height="5.0"
@@ -416,7 +407,7 @@
 
         <rect
           class="bar"
-          x="306.5"
+          x="291.0"
           y="789.8"
           width="9.5"
           height="32.2"
@@ -425,7 +416,7 @@
 
         <rect
           class="bar"
-          x="322.1"
+          x="306.5"
           y="798.9"
           width="9.5"
           height="23.1"
@@ -434,7 +425,7 @@
 
         <rect
           class="bar"
-          x="337.6"
+          x="322.1"
           y="785.3"
           width="9.5"
           height="36.7"
@@ -443,7 +434,7 @@
 
         <rect
           class="bar"
-          x="353.1"
+          x="337.6"
           y="803.5"
           width="9.5"
           height="18.5"
@@ -452,7 +443,7 @@
 
         <rect
           class="bar"
-          x="368.7"
+          x="353.1"
           y="817.0"
           width="9.5"
           height="5.0"
@@ -461,7 +452,7 @@
 
         <rect
           class="bar"
-          x="384.2"
+          x="368.7"
           y="798.9"
           width="9.5"
           height="23.1"
@@ -470,7 +461,7 @@
 
         <rect
           class="bar"
-          x="399.7"
+          x="384.2"
           y="817.0"
           width="9.5"
           height="5.0"
@@ -479,7 +470,7 @@
 
         <rect
           class="bar"
-          x="415.3"
+          x="399.7"
           y="776.2"
           width="9.5"
           height="45.8"
@@ -488,7 +479,7 @@
 
         <rect
           class="bar"
-          x="430.8"
+          x="415.3"
           y="712.7"
           width="9.5"
           height="109.3"
@@ -497,7 +488,7 @@
 
         <rect
           class="bar"
-          x="446.3"
+          x="430.8"
           y="717.2"
           width="9.5"
           height="104.8"
@@ -506,7 +497,7 @@
 
         <rect
           class="bar"
-          x="461.9"
+          x="446.3"
           y="671.8"
           width="9.5"
           height="150.2"
@@ -515,7 +506,7 @@
 
         <rect
           class="bar"
-          x="477.4"
+          x="461.9"
           y="653.7"
           width="9.5"
           height="168.3"
@@ -524,7 +515,7 @@
 
         <rect
           class="bar"
-          x="492.9"
+          x="477.4"
           y="671.8"
           width="9.5"
           height="150.2"
@@ -533,10 +524,19 @@
 
         <rect
           class="bar"
-          x="508.5"
-          y="771.7"
+          x="492.9"
+          y="739.9"
           width="9.5"
-          height="50.3"
+          height="82.1"
+          opacity="0.95"
+        />
+
+        <rect
+          class="bar"
+          x="508.5"
+          y="803.5"
+          width="9.5"
+          height="18.5"
           opacity="0.95"
         />
 
@@ -560,7 +560,7 @@
     x="58"
     y="849"
   >
-    OCT 30
+    OCT 31
   </text>
 
   <text
@@ -569,11 +569,11 @@
     y="849"
     text-anchor="middle"
   >
-    NOV 14
+    NOV 15
   </text>
 
   <text class="graph-label" x="518" y="849" text-anchor="end">
-    NOV 28
+    NOV 29
   </text>
 
   <line class="heavy-rule" x1="835" y1="265" x2="1142" y2="265" />
@@ -587,20 +587,20 @@
   </text>
 
   <text class="score-main" x="835" y="399">
-    599
+    568
   </text>
 
   <line class="fine-rule" x1="835" y1="424" x2="1142" y2="424" />
 
   <text class="score-label" x="835" y="458">xC · EXPECTED</text>
-  <text class="score-value" x="835" y="512">486.0</text>
+  <text class="score-value" x="835" y="512">481.7</text>
   <text
     class="score-detail"
     x="1142"
     y="509"
     text-anchor="end"
   >
-    23% ABOVE XC
+    18% ABOVE XC
   </text>
 
   <line class="fine-rule" x1="835" y1="540" x2="1142" y2="540" />
@@ -609,7 +609,7 @@
   <text class="score-value" x="835" y="625">27</text>
 
   <text class="score-label" x="1000" y="575">DAY STREAK</text>
-  <text class="score-value" x="1000" y="625">7</text>
+  <text class="score-value" x="1000" y="625">8</text>
 
   <line class="fine-rule" x1="835" y1="651" x2="1142" y2="651" />
 
@@ -627,7 +627,7 @@
 
         <g
           role="listitem"
-          aria-label="2026-11-23: W"
+          aria-label="2026-11-24: W"
         >
           <circle
             class="form-win"
@@ -648,7 +648,7 @@
 
         <g
           role="listitem"
-          aria-label="2026-11-24: W"
+          aria-label="2026-11-25: W"
         >
           <circle
             class="form-win"
@@ -669,7 +669,7 @@
 
         <g
           role="listitem"
-          aria-label="2026-11-25: W"
+          aria-label="2026-11-26: W"
         >
           <circle
             class="form-win"
@@ -690,7 +690,7 @@
 
         <g
           role="listitem"
-          aria-label="2026-11-26: W"
+          aria-label="2026-11-27: W"
         >
           <circle
             class="form-win"
@@ -711,22 +711,22 @@
 
         <g
           role="listitem"
-          aria-label="2026-11-27: W"
+          aria-label="2026-11-28: D"
         >
           <circle
-            class="form-win"
+            class="form-draw"
             cx="1084"
             cy="736"
             r="18"
           />
 
           <text
-            class="form-letter form-letter-win"
+            class="form-letter"
             x="1084"
             y="741"
             text-anchor="middle"
           >
-            W
+            D
           </text>
         </g>
 
@@ -780,7 +780,7 @@
               x="58"
               dy="0"
             >
-              46% of recent commits arrive in
+              47% of recent commits arrive in
             </tspan>
 
             <tspan
@@ -825,7 +825,7 @@
           x="486"
           y="1018"
         >
-          JavaScript
+          PHP
         </text>
 
         <text
@@ -833,7 +833,7 @@
           x="486"
           y="1043"
         >
-          CAPTAIN · IN FORM · 50%
+          CAPTAIN · IN FORM · 51%
         </text>
 
         <line
@@ -857,7 +857,7 @@
           x="486"
           y="1112"
         >
-          PHP
+          JavaScript
         </text>
 
         <text
@@ -865,7 +865,7 @@
           x="486"
           y="1137"
         >
-          RISING · 50%
+          RISING · 49%
         </text>
 
         <line
@@ -953,7 +953,7 @@
               x="820"
               dy="29"
             >
-              6-player squad. Friday wears the
+              6-player squad. Monday wears the
             </tspan>
 
             <tspan
@@ -972,10 +972,10 @@
   <text class="footer-copy" x="58" y="1447">TOBIAS BLECKERT</text>
 
   <text class="footer-issue" x="600" y="1452" text-anchor="middle">
-    028.2
+    029.1
   </text>
 
   <text class="footer-copy" x="1142" y="1447" text-anchor="end">
-    SECOND EDITION OF THE DAY
+    FIRST EDITION OF THE DAY
   </text>
 </svg>
