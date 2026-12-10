@@ -7,16 +7,16 @@
   viewBox="0 0 1200 1480"
   role="img"
   aria-labelledby="title desc"
-  data-issue-date="2026-12-09"
+  data-issue-date="2026-12-10"
   data-issue-edition="1"
-  data-theme="light"
+  data-theme="dark"
 >
   <title id="title">
-    Tobias Bleckert — Il Codice Sportivo, issue 009.1, light edition
+    Tobias Bleckert — Il Codice Sportivo, issue 010.1, dark edition
   </title>
 
   <desc id="desc">
-    A sporting-paper profile with a footballer-coder illustration, 644 contributions against 566.7 xC, 27 active days, a 18-day streak, recent form, and 6 active projects.
+    A sporting-paper profile with a footballer-coder illustration, 692 contributions against 581.3 xC, 28 active days, a 19-day streak, recent form, and 6 active projects.
   </desc>
 
   <style>
@@ -28,53 +28,53 @@
         Helvetica,
         Arial,
         sans-serif;
-      fill: #1f2328;
+      fill: #f0f6fc;
     }
 
     .paper {
-      fill: #ffffff;
+      fill: #0d1117;
     }
 
     .crease {
-      stroke: #d0d7de;
+      stroke: #30363d;
       stroke-width: 2;
       opacity: 0.35;
     }
 
     .rule {
-      stroke: #57606a;
+      stroke: #8c959f;
       stroke-width: 3;
     }
 
     .fine-rule {
-      stroke: #d0d7de;
+      stroke: #30363d;
       stroke-width: 1;
     }
 
     .heavy-rule {
-      stroke: #57606a;
+      stroke: #8c959f;
       stroke-width: 7;
     }
 
     .bar {
-      fill: #1f2328;
+      fill: #f0f6fc;
     }
 
     .form-win {
-      fill: #1f2328;
-      stroke: #1f2328;
+      fill: #f0f6fc;
+      stroke: #f0f6fc;
       stroke-width: 2;
     }
 
     .form-draw {
       fill: none;
-      stroke: #1f2328;
+      stroke: #f0f6fc;
       stroke-width: 2;
     }
 
     .form-loss {
       fill: none;
-      stroke: #d0d7de;
+      stroke: #30363d;
       stroke-width: 2;
     }
 
@@ -141,7 +141,7 @@
     }
 
     .form-letter-win {
-      fill: #ffffff;
+      fill: #0d1117;
     }
 
     .column-title {
@@ -151,7 +151,7 @@
     }
 
     .squad-number {
-      fill: #1f2328;
+      fill: #f0f6fc;
       font-size: 20px;
     }
 
@@ -193,7 +193,7 @@
     x="58"
     y="61"
   >
-    WEDNESDAY 9 DECEMBER 2026
+    THURSDAY 10 DECEMBER 2026
   </text>
 
   <text
@@ -202,7 +202,7 @@
     y="61"
     text-anchor="middle"
   >
-    ISSUE 009.1 · MIDDAY EDITION · 13:01
+    ISSUE 010.1 · MIDDAY EDITION · 13:01
   </text>
 
   <text
@@ -231,7 +231,7 @@
     x="58"
     y="315"
   >
-    <tspan x="58">Diciotto giorni</tspan>
+    <tspan x="58">Diciannove giorni</tspan>
     <tspan x="58" dy="70">senza fermarsi.</tspan>
   </text>
 
@@ -246,7 +246,7 @@
               x="58"
               dy="0"
             >
-              18 days unbeaten. JavaScript controls the
+              19 days unbeaten. PHP controls the
             </tspan>
 
             <tspan
@@ -273,42 +273,33 @@
         <rect
           class="bar"
           x="58.0"
-          y="585.6"
+          y="648.0"
           width="9.5"
-          height="236.4"
+          height="174.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="73.5"
-          y="626.5"
+          y="664.0"
           width="9.5"
-          height="195.5"
+          height="158.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="89.1"
-          y="644.6"
+          y="680.0"
           width="9.5"
-          height="177.4"
+          height="142.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="104.6"
-          y="662.8"
-          width="9.5"
-          height="159.2"
-          opacity="0.95"
-        />
-
-        <rect
-          class="bar"
-          x="120.1"
           y="817.0"
           width="9.5"
           height="5.0"
@@ -317,61 +308,61 @@
 
         <rect
           class="bar"
-          x="135.7"
-          y="789.8"
+          x="120.1"
+          y="792.0"
           width="9.5"
-          height="32.2"
+          height="30.0"
+          opacity="0.95"
+        />
+
+        <rect
+          class="bar"
+          x="135.7"
+          y="800.0"
+          width="9.5"
+          height="22.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="151.2"
-          y="798.9"
+          y="788.0"
           width="9.5"
-          height="23.1"
+          height="34.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="166.7"
-          y="785.3"
+          y="804.0"
           width="9.5"
-          height="36.7"
+          height="18.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="182.3"
-          y="803.5"
+          y="804.0"
           width="9.5"
-          height="18.5"
+          height="18.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="197.8"
-          y="817.0"
+          y="800.0"
           width="9.5"
-          height="5.0"
-          opacity="0.2"
-        />
-
-        <rect
-          class="bar"
-          x="213.3"
-          y="798.9"
-          width="9.5"
-          height="23.1"
+          height="22.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
-          x="228.9"
+          x="213.3"
           y="817.0"
           width="9.5"
           height="5.0"
@@ -380,79 +371,79 @@
 
         <rect
           class="bar"
-          x="244.4"
-          y="776.2"
+          x="228.9"
+          y="764.0"
           width="9.5"
-          height="45.8"
+          height="58.0"
+          opacity="0.95"
+        />
+
+        <rect
+          class="bar"
+          x="244.4"
+          y="720.0"
+          width="9.5"
+          height="102.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="259.9"
-          y="712.7"
+          y="708.0"
           width="9.5"
-          height="109.3"
+          height="114.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="275.5"
-          y="717.2"
+          y="656.0"
           width="9.5"
-          height="104.8"
+          height="166.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="291.0"
-          y="671.8"
+          y="632.0"
           width="9.5"
-          height="150.2"
+          height="190.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="306.5"
-          y="653.7"
+          y="684.0"
           width="9.5"
-          height="168.3"
+          height="138.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="322.1"
-          y="671.8"
+          y="748.0"
           width="9.5"
-          height="150.2"
+          height="74.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="337.6"
-          y="739.9"
+          y="732.0"
           width="9.5"
-          height="82.1"
+          height="90.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="353.1"
-          y="744.5"
-          width="9.5"
-          height="77.5"
-          opacity="0.95"
-        />
-
-        <rect
-          class="bar"
-          x="368.7"
           y="572.0"
           width="9.5"
           height="250.0"
@@ -461,82 +452,91 @@
 
         <rect
           class="bar"
-          x="384.2"
-          y="640.1"
+          x="368.7"
+          y="660.0"
           width="9.5"
-          height="181.9"
+          height="162.0"
+          opacity="0.95"
+        />
+
+        <rect
+          class="bar"
+          x="384.2"
+          y="620.0"
+          width="9.5"
+          height="202.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="399.7"
-          y="640.1"
+          y="700.0"
           width="9.5"
-          height="181.9"
+          height="122.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="415.3"
-          y="694.5"
+          y="708.0"
           width="9.5"
-          height="127.5"
+          height="114.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="430.8"
-          y="703.6"
+          y="728.0"
           width="9.5"
-          height="118.4"
+          height="94.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="446.3"
-          y="717.2"
+          y="712.0"
           width="9.5"
-          height="104.8"
+          height="110.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="461.9"
-          y="699.1"
+          y="612.0"
           width="9.5"
-          height="122.9"
+          height="210.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="477.4"
-          y="631.0"
+          y="668.0"
           width="9.5"
-          height="191.0"
+          height="154.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="492.9"
-          y="658.2"
+          y="720.0"
           width="9.5"
-          height="163.8"
+          height="102.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="508.5"
-          y="753.5"
+          y="732.0"
           width="9.5"
-          height="68.5"
+          height="90.0"
           opacity="0.95"
         />
 
@@ -560,7 +560,7 @@
     x="58"
     y="849"
   >
-    NOV 10
+    NOV 11
   </text>
 
   <text
@@ -569,11 +569,11 @@
     y="849"
     text-anchor="middle"
   >
-    NOV 25
+    NOV 26
   </text>
 
   <text class="graph-label" x="518" y="849" text-anchor="end">
-    DEC 9
+    DEC 10
   </text>
 
   <line class="heavy-rule" x1="835" y1="265" x2="1142" y2="265" />
@@ -587,29 +587,29 @@
   </text>
 
   <text class="score-main" x="835" y="399">
-    644
+    692
   </text>
 
   <line class="fine-rule" x1="835" y1="424" x2="1142" y2="424" />
 
   <text class="score-label" x="835" y="458">xC · EXPECTED</text>
-  <text class="score-value" x="835" y="512">566.7</text>
+  <text class="score-value" x="835" y="512">581.3</text>
   <text
     class="score-detail"
     x="1142"
     y="509"
     text-anchor="end"
   >
-    14% ABOVE XC
+    19% ABOVE XC
   </text>
 
   <line class="fine-rule" x1="835" y1="540" x2="1142" y2="540" />
 
   <text class="score-label" x="835" y="575">ACTIVE DAYS</text>
-  <text class="score-value" x="835" y="625">27</text>
+  <text class="score-value" x="835" y="625">28</text>
 
   <text class="score-label" x="1000" y="575">DAY STREAK</text>
-  <text class="score-value" x="1000" y="625">18</text>
+  <text class="score-value" x="1000" y="625">19</text>
 
   <line class="fine-rule" x1="835" y1="651" x2="1142" y2="651" />
 
@@ -627,7 +627,7 @@
 
         <g
           role="listitem"
-          aria-label="2026-12-04: W"
+          aria-label="2026-12-05: W"
         >
           <circle
             class="form-win"
@@ -648,7 +648,7 @@
 
         <g
           role="listitem"
-          aria-label="2026-12-05: W"
+          aria-label="2026-12-06: W"
         >
           <circle
             class="form-win"
@@ -669,7 +669,7 @@
 
         <g
           role="listitem"
-          aria-label="2026-12-06: W"
+          aria-label="2026-12-07: W"
         >
           <circle
             class="form-win"
@@ -690,7 +690,7 @@
 
         <g
           role="listitem"
-          aria-label="2026-12-07: W"
+          aria-label="2026-12-08: W"
         >
           <circle
             class="form-win"
@@ -711,7 +711,7 @@
 
         <g
           role="listitem"
-          aria-label="2026-12-08: W"
+          aria-label="2026-12-09: W"
         >
           <circle
             class="form-win"
@@ -780,7 +780,7 @@
               x="58"
               dy="0"
             >
-              44% of recent commits arrive in
+              41% of recent commits arrive in
             </tspan>
 
             <tspan
@@ -833,7 +833,7 @@
           x="486"
           y="1043"
         >
-          CAPTAIN · IN FORM · 58%
+          CAPTAIN · IN FORM · 62%
         </text>
 
         <line
@@ -865,7 +865,7 @@
           x="486"
           y="1137"
         >
-          RISING · 42%
+          RISING · 38%
         </text>
 
   </g>
@@ -921,7 +921,7 @@
               x="820"
               dy="29"
             >
-              6-player squad. Tuesday wears
+              6-player squad. Wednesday wears
             </tspan>
 
             <tspan
@@ -940,7 +940,7 @@
   <text class="footer-copy" x="58" y="1447">TOBIAS BLECKERT</text>
 
   <text class="footer-issue" x="600" y="1452" text-anchor="middle">
-    009.1
+    010.1
   </text>
 
   <text class="footer-copy" x="1142" y="1447" text-anchor="end">
