@@ -8,15 +8,15 @@
   role="img"
   aria-labelledby="title desc"
   data-issue-date="2026-12-16"
-  data-issue-edition="1"
+  data-issue-edition="2"
   data-theme="dark"
 >
   <title id="title">
-    Tobias Bleckert — Il Codice Sportivo, issue 016.1, dark edition
+    Tobias Bleckert — Il Codice Sportivo, issue 016.2, dark edition
   </title>
 
   <desc id="desc">
-    A sporting-paper profile with a footballer-coder illustration, 851 contributions against 598.7 xC, 29 active days, a 25-day streak, recent form, and 8 active projects.
+    A sporting-paper profile with a footballer-coder illustration, 898 contributions against 598.7 xC, 29 active days, a 25-day streak, recent form, and 8 active projects.
   </desc>
 
   <style>
@@ -202,7 +202,7 @@
     y="61"
     text-anchor="middle"
   >
-    ISSUE 016.1 · MIDDAY EDITION · 12:04
+    ISSUE 016.2 · LATE EDITION · 21:04
   </text>
 
   <text
@@ -273,36 +273,36 @@
         <rect
           class="bar"
           x="58.0"
-          y="789.3"
+          y="790.1"
           width="9.5"
-          height="32.7"
+          height="31.9"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="73.5"
-          y="804.3"
+          y="804.4"
           width="9.5"
-          height="17.7"
+          height="17.6"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="89.1"
-          y="804.3"
+          y="804.4"
           width="9.5"
-          height="17.7"
+          height="17.6"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="104.6"
-          y="800.5"
+          y="800.8"
           width="9.5"
-          height="21.5"
+          height="21.2"
           opacity="0.95"
         />
 
@@ -318,198 +318,198 @@
         <rect
           class="bar"
           x="135.7"
-          y="766.8"
+          y="768.7"
           width="9.5"
-          height="55.2"
+          height="53.3"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="151.2"
-          y="725.6"
+          y="729.3"
           width="9.5"
-          height="96.4"
+          height="92.7"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="166.7"
-          y="714.3"
+          y="718.6"
           width="9.5"
-          height="107.7"
+          height="103.4"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="182.3"
-          y="665.7"
+          y="672.1"
           width="9.5"
-          height="156.3"
+          height="149.9"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="197.8"
-          y="643.2"
+          y="650.7"
           width="9.5"
-          height="178.8"
+          height="171.3"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="213.3"
-          y="691.9"
+          y="697.2"
           width="9.5"
-          height="130.1"
+          height="124.8"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="228.9"
-          y="751.8"
+          y="754.4"
           width="9.5"
-          height="70.2"
+          height="67.6"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="244.4"
-          y="736.8"
+          y="740.1"
           width="9.5"
-          height="85.2"
+          height="81.9"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="259.9"
-          y="587.0"
+          y="597.0"
           width="9.5"
-          height="235.0"
+          height="225.0"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="275.5"
-          y="669.4"
+          y="675.7"
           width="9.5"
-          height="152.6"
+          height="146.3"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="291.0"
-          y="631.9"
+          y="639.9"
           width="9.5"
-          height="190.1"
+          height="182.1"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="306.5"
-          y="706.9"
+          y="711.5"
           width="9.5"
-          height="115.1"
+          height="110.5"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="322.1"
-          y="714.3"
+          y="718.6"
           width="9.5"
-          height="107.7"
+          height="103.4"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="337.6"
-          y="733.1"
+          y="736.5"
           width="9.5"
-          height="88.9"
+          height="85.5"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="353.1"
-          y="718.1"
+          y="722.2"
           width="9.5"
-          height="103.9"
+          height="99.8"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="368.7"
-          y="624.4"
+          y="632.8"
           width="9.5"
-          height="197.6"
+          height="189.2"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="384.2"
-          y="676.9"
+          y="682.8"
           width="9.5"
-          height="145.1"
+          height="139.2"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="399.7"
-          y="725.6"
+          y="729.3"
           width="9.5"
-          height="96.4"
+          height="92.7"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="415.3"
-          y="669.4"
+          y="675.7"
           width="9.5"
-          height="152.6"
+          height="146.3"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="430.8"
-          y="624.4"
+          y="632.8"
           width="9.5"
-          height="197.6"
+          height="189.2"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="446.3"
-          y="613.2"
+          y="622.1"
           width="9.5"
-          height="208.8"
+          height="199.9"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="461.9"
-          y="579.5"
+          y="589.9"
           width="9.5"
-          height="242.5"
+          height="232.1"
           opacity="0.95"
         />
 
@@ -525,18 +525,18 @@
         <rect
           class="bar"
           x="492.9"
-          y="714.3"
+          y="718.6"
           width="9.5"
-          height="107.7"
+          height="103.4"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="508.5"
-          y="789.3"
+          y="632.8"
           width="9.5"
-          height="32.7"
+          height="189.2"
           opacity="0.95"
         />
 
@@ -587,7 +587,7 @@
   </text>
 
   <text class="score-main" x="835" y="399">
-    851
+    898
   </text>
 
   <line class="fine-rule" x1="835" y1="424" x2="1142" y2="424" />
@@ -600,7 +600,7 @@
     y="509"
     text-anchor="end"
   >
-    42% ABOVE XC
+    50% ABOVE XC
   </text>
 
   <line class="fine-rule" x1="835" y1="540" x2="1142" y2="540" />
@@ -780,7 +780,7 @@
               x="58"
               dy="0"
             >
-              45% of recent commits arrive in
+              43% of recent commits arrive in
             </tspan>
 
             <tspan
@@ -972,10 +972,10 @@
   <text class="footer-copy" x="58" y="1447">TOBIAS BLECKERT</text>
 
   <text class="footer-issue" x="600" y="1452" text-anchor="middle">
-    016.1
+    016.2
   </text>
 
   <text class="footer-copy" x="1142" y="1447" text-anchor="end">
-    FIRST EDITION OF THE DAY
+    SECOND EDITION OF THE DAY
   </text>
 </svg>
