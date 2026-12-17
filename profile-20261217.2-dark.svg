@@ -8,15 +8,15 @@
   role="img"
   aria-labelledby="title desc"
   data-issue-date="2026-12-17"
-  data-issue-edition="1"
-  data-theme="light"
+  data-issue-edition="2"
+  data-theme="dark"
 >
   <title id="title">
-    Tobias Bleckert — Il Codice Sportivo, issue 017.1, light edition
+    Tobias Bleckert — Il Codice Sportivo, issue 017.2, dark edition
   </title>
 
   <desc id="desc">
-    A sporting-paper profile with a footballer-coder illustration, 913 contributions against 598.0 xC, 29 active days, a 26-day streak, recent form, and 8 active projects.
+    A sporting-paper profile with a footballer-coder illustration, 945 contributions against 598.3 xC, 29 active days, a 26-day streak, recent form, and 8 active projects.
   </desc>
 
   <style>
@@ -28,53 +28,53 @@
         Helvetica,
         Arial,
         sans-serif;
-      fill: #1f2328;
+      fill: #f0f6fc;
     }
 
     .paper {
-      fill: #ffffff;
+      fill: #0d1117;
     }
 
     .crease {
-      stroke: #d0d7de;
+      stroke: #30363d;
       stroke-width: 2;
       opacity: 0.35;
     }
 
     .rule {
-      stroke: #57606a;
+      stroke: #8c959f;
       stroke-width: 3;
     }
 
     .fine-rule {
-      stroke: #d0d7de;
+      stroke: #30363d;
       stroke-width: 1;
     }
 
     .heavy-rule {
-      stroke: #57606a;
+      stroke: #8c959f;
       stroke-width: 7;
     }
 
     .bar {
-      fill: #1f2328;
+      fill: #f0f6fc;
     }
 
     .form-win {
-      fill: #1f2328;
-      stroke: #1f2328;
+      fill: #f0f6fc;
+      stroke: #f0f6fc;
       stroke-width: 2;
     }
 
     .form-draw {
       fill: none;
-      stroke: #1f2328;
+      stroke: #f0f6fc;
       stroke-width: 2;
     }
 
     .form-loss {
       fill: none;
-      stroke: #d0d7de;
+      stroke: #30363d;
       stroke-width: 2;
     }
 
@@ -141,7 +141,7 @@
     }
 
     .form-letter-win {
-      fill: #ffffff;
+      fill: #0d1117;
     }
 
     .column-title {
@@ -151,7 +151,7 @@
     }
 
     .squad-number {
-      fill: #1f2328;
+      fill: #f0f6fc;
       font-size: 20px;
     }
 
@@ -202,7 +202,7 @@
     y="61"
     text-anchor="middle"
   >
-    ISSUE 017.1 · MIDDAY EDITION · 13:25
+    ISSUE 017.2 · EVENING EDITION · 20:58
   </text>
 
   <text
@@ -246,7 +246,7 @@
               x="58"
               dy="0"
             >
-              26 days unbeaten. JavaScript controls the
+              26 days unbeaten. PHP controls the
             </tspan>
 
             <tspan
@@ -471,27 +471,27 @@
         <rect
           class="bar"
           x="399.7"
-          y="679.6"
+          y="676.1"
           width="9.5"
-          height="142.4"
+          height="145.9"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="415.3"
-          y="637.9"
+          y="620.6"
           width="9.5"
-          height="184.1"
+          height="201.4"
           opacity="0.95"
         />
 
         <rect
           class="bar"
           x="430.8"
-          y="627.5"
+          y="620.6"
           width="9.5"
-          height="194.5"
+          height="201.4"
           opacity="0.95"
         />
 
@@ -534,9 +534,9 @@
         <rect
           class="bar"
           x="508.5"
-          y="759.4"
+          y="676.1"
           width="9.5"
-          height="62.6"
+          height="145.9"
           opacity="0.95"
         />
 
@@ -587,20 +587,20 @@
   </text>
 
   <text class="score-main" x="835" y="399">
-    913
+    945
   </text>
 
   <line class="fine-rule" x1="835" y1="424" x2="1142" y2="424" />
 
   <text class="score-label" x="835" y="458">xC · EXPECTED</text>
-  <text class="score-value" x="835" y="512">598.0</text>
+  <text class="score-value" x="835" y="512">598.3</text>
   <text
     class="score-detail"
     x="1142"
     y="509"
     text-anchor="end"
   >
-    53% ABOVE XC
+    58% ABOVE XC
   </text>
 
   <line class="fine-rule" x1="835" y1="540" x2="1142" y2="540" />
@@ -833,7 +833,7 @@
           x="486"
           y="1043"
         >
-          CAPTAIN · IN FORM · 59%
+          CAPTAIN · IN FORM · 60%
         </text>
 
         <line
@@ -865,7 +865,7 @@
           x="486"
           y="1137"
         >
-          RISING · 40%
+          RISING · 39%
         </text>
 
         <line
@@ -972,10 +972,10 @@
   <text class="footer-copy" x="58" y="1447">TOBIAS BLECKERT</text>
 
   <text class="footer-issue" x="600" y="1452" text-anchor="middle">
-    017.1
+    017.2
   </text>
 
   <text class="footer-copy" x="1142" y="1447" text-anchor="end">
-    FIRST EDITION OF THE DAY
+    SECOND EDITION OF THE DAY
   </text>
 </svg>
